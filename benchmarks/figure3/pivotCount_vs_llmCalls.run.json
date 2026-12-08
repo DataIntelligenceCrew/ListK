@@ -1,0 +1,15 @@
+{
+  "commit": "abf98c856c8e0c5d85af7d0e0af7f2348510997a",
+  "dirty_diff": "",
+  "command": "benchmarks/figure3/plot_figure3.py",
+  "config": {
+    "n": 1000,
+    "list_size": 20
+  },
+  "uv_lock_sha256": "d94cbe263ebfbbba77e7a7f99b1efd2e17cf5432687fbde0bbb2eb5ac341ba82",
+  "python": "3.13.3",
+  "machine": "Linux x86_64, 16 CPUs",
+  "started": "2026-12-07T23:07:21.771008+00:00",
+  "ended": "2026-12-07T23:07:22.157735+00:00",
+  "wall_clock_s": 0.386727
+}

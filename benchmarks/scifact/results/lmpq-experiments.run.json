@@ -1,0 +1,38 @@
+{
+  "commit": "7d778f0435c60d992edaee47b8a261ecaa95284f",
+  "dirty_diff": "",
+  "command": "benchmarks/scifact/run_scifact.py --data-dir $SCIFACT_DIR --config lmpq-experiments --backend vllm --devices 1 2 3 5 6 --queries 25 --seed 0 --out $OUT_DIR",
+  "config": {
+    "data_dir": "$SCIFACT_DIR",
+    "config": "lmpq-experiments",
+    "backend": "vllm",
+    "devices": [
+      1,
+      2,
+      3,
+      5,
+      6
+    ],
+    "queries": 25,
+    "seed": 0,
+    "out": "$OUT_DIR"
+  },
+  "uv_lock_sha256": "d94cbe263ebfbbba77e7a7f99b1efd2e17cf5432687fbde0bbb2eb5ac341ba82",
+  "python": "3.12.12",
+  "machine": "Linux x86_64, 255 CPUs",
+  "started": "2026-12-07T23:21:19.682231+00:00",
+  "ended": "2026-12-07T23:47:32.151394+00:00",
+  "wall_clock_s": 1572.469163,
+  "plan": {
+    "aggregation": "lmpq",
+    "survivors": null,
+    "select_pivots": 16,
+    "sort_pivots": 16,
+    "list_size": 20,
+    "estimated_calls": 281.7368421052632,
+    "estimated_recall": 1.0,
+    "physical_pivots": 2,
+    "early_stopping": true
+  },
+  "model": "castorini/rank_zephyr_7b_v1_full"
+}

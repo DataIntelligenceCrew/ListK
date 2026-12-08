@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper."
+title: "ListK"
+authors:
+  - family-names: Shin
+    given-names: Jason
+  - family-names: Chang
+    given-names: Jiwon
+  - family-names: Nargesian
+    given-names: Fatemeh
+license: MIT
+preferred-citation:
+  type: article
+  title: "ListK: Semantic ORDER BY and LIMIT K with Listwise Prompting"
+  authors:
+    - family-names: Shin
+      given-names: Jason
+    - family-names: Chang
+      given-names: Jiwon
+    - family-names: Nargesian
+      given-names: Fatemeh
+  journal: "arXiv preprint arXiv:2603.17223"
+  year: 2026
+  url: "https://arxiv.org/abs/2603.17223"

@@ -1,0 +1,59 @@
+[project]
+name = "listk"
+version = "0.1.0"
+description = "Semantic ORDER BY and LIMIT K with listwise LLM rankers (ListK, arXiv:2603.17223)"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "NOTICE"]
+authors = [
+    { name = "Jason Shin" },
+    { name = "Jiwon Chang" },
+    { name = "Fatemeh Nargesian" },
+]
+requires-python = ">=3.11"
+dependencies = ["pandas>=2.0"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Database",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.optional-dependencies]
+vllm = ["vllm>=0.9", "sentence-transformers>=3"]
+openai = ["openai>=1.0", "sentence-transformers>=3"]
+embeddings = ["sentence-transformers>=3"]
+
+[project.urls]
+Paper = "https://arxiv.org/abs/2603.17223"
+
+[dependency-groups]
+benchmarks = [
+    "matplotlib>=3.10.9",
+]
+dev = [
+    "pytest>=8",
+    "ruff>=0.6",
+    "pandas-stubs",
+    "openai>=3.66.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/listk"]
+
+[tool.hatch.build.targets.sdist]
+only-include = ["src", "tests", "README.md", "LICENSE", "NOTICE", "CITATION.cff", "docs/errata.md"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "UP", "B", "N", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,1 @@
+ For the following subset of passages, their ground truth relative rankings are already established. Your final ranking should preserve their relative ordering to each other, while ranking the rest of the passages with respect to the known subset. The known partial ordering is: {order}

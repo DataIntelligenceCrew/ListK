@@ -1,0 +1,8 @@
+ListK
+Copyright (c) 2026 Jason Shin, Jiwon Chang, Fatemeh Nargesian
+
+The listwise ranking prompt in src/listk/rankers/prompts/ follows the default
+listwise template of RankLLM (https://github.com/castorini/rank_llm),
+Copyright the RankLLM authors, licensed under the Apache License 2.0, which in
+turn follows RankGPT (https://github.com/sunnweiwei/RankGPT), licensed under the
+Apache License 2.0.

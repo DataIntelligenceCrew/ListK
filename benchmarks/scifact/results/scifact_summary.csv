@@ -1,0 +1,3 @@
+config,aggregation,queries,recall_at_10,ndcg_at_10,llm_calls,rounds,latency_s,total_latency_s
+lmpq-experiments,lmpq,25,0.82,0.8073830278711828,381,14.56,61.20388184547424,1530.097046136856
+optimizer,lttopk,25,0.84,0.82,283,12,40.312098274230955,1007.8024568557739

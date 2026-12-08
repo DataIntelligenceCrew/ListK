@@ -1,0 +1,24 @@
+{
+  "commit": "4cf0545f1f70d333cc06754bce2ef523409bedbe",
+  "dirty_diff": "",
+  "command": "benchmarks/figure3/simulate_figure3.py --n 1000 --list-size 20 --trials 5000 --seed 0 --psi 0.001 0.01 0.1 0.5 --workers 15",
+  "config": {
+    "n": 1000,
+    "list_size": 20,
+    "trials": 5000,
+    "seed": 0,
+    "psi": [
+      0.001,
+      0.01,
+      0.1,
+      0.5
+    ],
+    "workers": 15
+  },
+  "uv_lock_sha256": "d94cbe263ebfbbba77e7a7f99b1efd2e17cf5432687fbde0bbb2eb5ac341ba82",
+  "python": "3.13.3",
+  "machine": "Linux x86_64, 16 CPUs",
+  "started": "2026-12-07T23:01:53.149353+00:00",
+  "ended": "2026-12-07T23:06:53.476615+00:00",
+  "wall_clock_s": 300.327262
+}
